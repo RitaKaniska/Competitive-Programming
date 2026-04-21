@@ -1,0 +1,1 @@
+{"name":"Local: CFRound992B","url":"c:\\Users\\Admin\\Documents\\Work\\CPTotal-NewOne\\CFRound992B.cpp","tests":[{"id":1733669734064,"input":"4\n1\n2\n4\n20\n","output":"1\n2\n2\n4\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Admin\\Documents\\Work\\CPTotal-NewOne\\CFRound992B.cpp","group":"local","local":true}

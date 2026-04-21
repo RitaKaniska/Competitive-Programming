@@ -1,0 +1,1 @@
+{"name":"Local: VOIMarathon-BD","url":"c:\\Users\\Admin\\Documents\\Work\\CPTotal-NewOne\\VOIMarathon-BD.cpp","tests":[{"id":1726119973470,"input":"3\n3 7 1\n15 2 2\n3 4 5\n","output":"2187\n50625\n763327764\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Admin\\Documents\\Work\\CPTotal-NewOne\\VOIMarathon-BD.cpp","group":"local","local":true}

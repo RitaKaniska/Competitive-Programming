@@ -1,0 +1,1 @@
+{"name":"Local: VNOICupDay1-B","url":"c:\\Users\\Admin\\Documents\\Work\\CPTotal-NewOne\\VNOICupDay1-B.cpp","tests":[{"id":1748787646190,"input":"5\n2 2\n1 6\n6 216\n2 12\n4 2\n","output":"0\n-1\n2 6 6\n-1\n-1\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Admin\\Documents\\Work\\CPTotal-NewOne\\VNOICupDay1-B.cpp","group":"local","local":true}

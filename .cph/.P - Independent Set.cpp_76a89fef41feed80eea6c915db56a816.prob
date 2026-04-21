@@ -1,0 +1,1 @@
+{"name":"Local: P - Independent Set","url":"c:\\Users\\Admin\\Documents\\Work\\CPTotal-NewOne\\P - Independent Set.cpp","tests":[{"id":1736819700838,"input":"3\n1 2\n2 3\n","output":"5\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Admin\\Documents\\Work\\CPTotal-NewOne\\P - Independent Set.cpp","group":"local","local":true}

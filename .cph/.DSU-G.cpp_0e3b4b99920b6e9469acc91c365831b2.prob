@@ -1,0 +1,1 @@
+{"name":"Local: DSU-G","url":"c:\\Users\\Admin\\Documents\\Work\\CPTotal-NewOne\\DSU-G.cpp","tests":[{"id":1724764616567,"input":"5 6\n1 2 3\n2 3 5\n2 4 2\n3 4 8\n5 1 7\n5 4 4\n","output":"14\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Admin\\Documents\\Work\\CPTotal-NewOne\\DSU-G.cpp","group":"local","local":true}

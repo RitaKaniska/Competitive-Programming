@@ -1,0 +1,1 @@
+{"name":"Local: Array Description","url":"c:\\Users\\Admin\\Documents\\Work\\CPTotal-NewOne\\Array Description.cpp","tests":[{"id":1775030540076,"input":"10 3\n0 0 0 0 0 0 0 0 0 0","output":"8119\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Admin\\Documents\\Work\\CPTotal-NewOne\\Array Description.cpp","group":"local","local":true}
